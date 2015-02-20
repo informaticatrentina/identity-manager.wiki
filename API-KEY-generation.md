@@ -18,4 +18,5 @@ or in Mongo shell (easier):
 
 `
 > use identity_manager
-> db.apps.insert({"name" : "pianosalute", "token" : "aRanDomSTring", "description" : "pianosalute.partecipa.tn.it"})`
+> db.apps.insert({"name" : "pianosalute", "token" : "aRanDomSTring", "description" : "pianosalute.partecipa.tn.it"})
+`
