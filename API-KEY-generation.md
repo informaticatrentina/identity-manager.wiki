@@ -2,7 +2,7 @@ In order to use the Identity Manager, an app needs its own API KEY
 The API KEY needs to be added in the Identity Manager in the `apps` collection.
 This can be done in different ways
 
-`$ mongoimport -d identity-manager -c apps --username user --password pass --jsonArray --file apikey.json`
+`$ mongoimport -d identity_manager -c apps --username user --password pass --jsonArray --file apikey.json`
 
 `apikey.json` file content needs to be something like:
 
@@ -16,4 +16,6 @@ This can be done in different ways
 
 or in Mongo shell (easier):
 
-`> db.apps.insert({"name" : "pianosalute", "token" : "aRanDomSTring", "description" : "pianosalute.partecipa.tn.it"})`
+`
+> use identity_manager
+> db.apps.insert({"name" : "pianosalute", "token" : "aRanDomSTring", "description" : "pianosalute.partecipa.tn.it"})`
