@@ -10,13 +10,13 @@ This can be done in different ways
 `apikey.json` file content needs to be something like:
 
 
-`
+```json
     {
        "name" : "New site",
        "token" : "ylk4fgweaadbdsnb",
        "description" : "new site"
     }
-`
+```
 
 
 or in Mongo shell:
