@@ -1,5 +1,3 @@
-# API KEY Generation
-
 In order to use the Identity Manager, an app needs its own API KEY
 The API KEY needs to be added in the Identity Manager in the `apps` collection:
 This can be done in different ways
