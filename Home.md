@@ -6,18 +6,16 @@ This can be done in different ways
 
 `$ mongoimport -d identity-manager -c apps --username user --password pass --jsonArray --file apikey.json`
 
-
 `apikey.json` file content needs to be something like:
 
-
 ```json
-    {
-       "name" : "New site",
-       "token" : "ylk4fgweaadbdsnb",
-       "description" : "new site"
-    }
+{
+  "name" : "pianosalute",
+  "token" : "aRanDomSTring",
+  "description" : "pianosalute.partecipa.tn.it"
+}
 ```
 
+or in Mongo shell (easier):
 
-or in Mongo shell:
-`> db.apps.insert({"name" : "New site", "token" : "ylk4fgweaadbdsnbakjsksjaksjak", "description" : "new site"})`
+`> db.apps.insert({"name" : "pianosalute", "token" : "aRanDomSTring", "description" : "pianosalute.partecipa.tn.it"})`
