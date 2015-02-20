@@ -6,7 +6,10 @@ This can be done in different ways
 
 `$ mongoimport -d identity-manager -c apps --username user --password pass --jsonArray --file apikey.json`
 
+
 `apikey.json` file content needs to be something like:
+
+
 `
     {
        "name" : "New site",
