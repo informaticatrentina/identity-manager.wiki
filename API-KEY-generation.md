@@ -20,3 +20,13 @@ or in Mongo shell (easier):
 > use identity_manager
 > db.apps.insert({"name" : "pianosalute", "token" : "aRanDomSTring", "description" : "pianosalute.partecipa.tn.it"})
 ```
+
+### Utilities
+
+* random string generation
+
+  `$ cat /dev/urandom | tr -dc 'a-zA-Z0-9' | fold -w 16 | head -n 10`
+
+* timestamp generation
+
+  `$ date +%s`
